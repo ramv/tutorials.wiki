@@ -68,3 +68,14 @@
    ```bash
    $ /Users/ram/composer.phar require anahkiasen/former
    ```
+1. Add [HTML Minify](https://github.com/fitztrev/laravel-html-minify)
+   
+   ```bash
+    $ /Users/ram/composer.phar require --dev "fitztrev/laravel-html-minify"
+   ```
+1. Add [Cashier](https://github.com/laravel/cashier)
+    
+   ```bash
+    $ /Users/ram/composer.phar require --dev "laravel/cashier"
+   ```
+
