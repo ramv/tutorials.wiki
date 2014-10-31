@@ -51,4 +51,20 @@
    ```bash
    $ /Users/ram/composer.phar require "frozennode/administrator"="~4.12.0"
    ```
-1. 
+1. Add [Ardent](https://github.com/laravelbook/ardent)
+
+   ```bash
+   $ /Users/ram/composer.phar require laravelbook/ardent="2.*"
+   ```
+
+1. Add [DebugBar](https://github.com/maximebf/php-debugbar)
+  
+   ```bash
+   $ /Users/ram/composer.phar require --dev maximebf/debugbar
+   ```
+
+1. Add [Former](https://github.com/Anahkiasen/former)
+   
+   ```bash
+   $ /Users/ram/composer.phar require anahkiasen/former
+   ```
