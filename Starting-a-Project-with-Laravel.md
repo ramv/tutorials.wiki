@@ -20,28 +20,35 @@
    $ /Users/ram/composer.phar require bllim/datatables="~1.3"
    ```
 
-1. Add [generators]() support for development
+1. Add [generators](https://github.com/JeffreyWay/Laravel-4-Generators) support for development
 
    ```bash
    $ /Users/ram/composer.phar require --dev way/generators="~2.0"
    ```
-1. Add [phpunit]() support for development
+1. Add [phpunit](https://github.com/sebastianbergmann/phpunit) support for development
 
    ```bash
    $ /Users/ram/composer.phar require --dev phpunit/phpunit="~4.0"
    ```
-1. Add [Mockery]() support for development and mock objects
+1. Add [Mockery](https://github.com/padraic/mockery) support for development and mock objects
 
    ```bash
    $ /Users/ram/composer.phar require --dev "mockery/mockery"="~0.9"
    ```
-1. Add [Woodling]() support for development
+1. Add [Woodling](https://github.com/summerstreet/woodling) support for development
 
    ```bash
    $ /Users/ram/composer.phar require --dev "summerstreet/woodling"="~0.1.6"
    ```
-1. Add [IDE Helper]() support for development
+1. Add [IDE Helper](https://github.com/barryvdh/laravel-ide-helper) support for development
 
    ```bash
    $ /Users/ram/composer.phar require --dev "barryvdh/laravel-ide-helper"="~1.11"
    ```
+
+1. Add [Admin Framework](https://github.com/FrozenNode/Laravel-Administrator)
+
+   ```bash
+   $ /Users/ram/composer.phar require "frozennode/administrator"="~4.12.0"
+   ```
+1. 
