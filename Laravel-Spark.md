@@ -27,5 +27,10 @@
    ``` 
 5. Create a new project
    ```
-    PATH=~/.composer/vendor/bin:$PATH ./spark new project-name
+   $ PATH=~/.composer/vendor/bin:$PATH ./spark new project-name
+   ```
+6. Change directory to the new project
+   ```
+   $ cd project-name
+   $ php artisan migrate
    ```
